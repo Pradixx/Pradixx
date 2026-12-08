@@ -24,12 +24,22 @@
 <img align="right" height="200" src="https://media0.giphy.com/media/v1.Y2lkPTc5MGI3NjExaXlybHc4aDhoMmVnZHJzbHpkdWNiZng1cTFnOG13Nm9naDVhbjZ1ayZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/GghGKaZ8JeHJx0apQC/giphy.gif" alt=""/>
 
 - 🎓 **Análise e Desenvolvimento de Sistemas** na Fatec Zona Sul (conclusão em 2027)
-- 💼 **Business Architect Jr.** — automação com N8N e IA, e-commerce, logística e documentação de processos
+- 💼 **Business Architect Jr.** na **Pato Jack**
 - 🧩 Full Stack sem stack fixa: entrego em **Java, TypeScript, Python, C# e SQL** conforme o projeto pede
 - 📈 Construindo ferramentas de **análise de investimentos** com dados da BRAPI e do Banco Central
 - 💡 Lema: *"Persistência e dedicação"*
 
 <br clear="right"/>
+
+---
+
+<h2 align="center">🦆 Na Pato Jack</h2>
+
+> Hoje passo boa parte dos meus dias na **Pato Jack**.
+>
+> Meu trabalho é olhar para como as coisas acontecem por lá — um pedido que sai, uma mensagem que chega, uma planilha que alguém atualiza toda manhã — e perguntar se dá para deixar isso mais leve. Às vezes a resposta é um fluxo no N8N, às vezes um agente de IA, às vezes só um processo bem escrito que todo mundo entende.
+>
+> Os projetos ficam entre a gente, mas o que eu levo deles fica aqui: aprendi que o melhor sistema é aquele que sai do caminho das pessoas. 💜
 
 ---
 
