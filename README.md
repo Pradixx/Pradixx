@@ -98,20 +98,6 @@
 
 ---
 
-<h2 align="center">⭐ Star History</h2>
-
-<div align="center">
-  <a href="https://www.star-history.com/#DeD-TechStack/BreakInv&DeD-TechStack/Juncao-Reddit-Git&Date">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/svg?repos=DeD-TechStack/BreakInv,DeD-TechStack/Juncao-Reddit-Git&type=Date&theme=dark" />
-      <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/svg?repos=DeD-TechStack/BreakInv,DeD-TechStack/Juncao-Reddit-Git&type=Date" />
-      <img alt="Star History Chart" src="https://api.star-history.com/svg?repos=DeD-TechStack/BreakInv,DeD-TechStack/Juncao-Reddit-Git&type=Date" width="600" />
-    </picture>
-  </a>
-</div>
-
----
-
 <h2 align="center">🐍 Cobrinha</h2>
 
 <div align="center">
