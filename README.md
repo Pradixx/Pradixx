@@ -37,7 +37,7 @@
 
 > Hoje passo boa parte dos meus dias na **Pato Jack**.
 >
-> Meu trabalho é olhar para como as coisas acontecem por lá — um pedido que sai, uma mensagem que chega, uma planilha que alguém atualiza toda manhã — e perguntar se dá para deixar isso mais leve. Às vezes a resposta é um fluxo no N8N, às vezes um agente de IA, às vezes só um processo bem escrito que todo mundo entende.
+> Meu trabalho é olhar para como as coisas acontecem por lá, um pedido que sai, uma mensagem que chega, uma planilha que alguém atualiza toda manhã, e perguntar se dá para deixar isso mais leve. Às vezes a resposta é uma feature bem feita, às vezes um agente de IA, às vezes só um processo bem escrito que todo mundo entende.
 >
 > Os projetos ficam entre a gente, mas o que eu levo deles fica aqui: aprendi que o melhor sistema é aquele que sai do caminho das pessoas. 💜
 
