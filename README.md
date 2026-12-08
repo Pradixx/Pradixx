@@ -90,6 +90,8 @@
 <h2 align="center">📊 Stats</h2>
 
 <div align="center">
+  <a href="https://ghcommits.com/u/Pradixx"><img src="https://ghcommits.com/api/badge/Pradixx.svg" alt="GitHub Commits Badge"/></a>
+  <br/><br/>
   <img src="./profile/stats.svg" height="165" alt="GitHub stats"/>
   <img src="./profile/top-langs.svg" height="165" alt="Linguagens mais usadas"/>
   <br/>
