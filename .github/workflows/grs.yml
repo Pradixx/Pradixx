@@ -19,7 +19,7 @@ jobs:
           card: stats
           options: username=${{ github.repository_owner }}&show_icons=true&hide_border=true&theme=midnight-purple&bg_color=0D1117&icon_color=A855F7&title_color=A855F7&locale=pt-br
           path: profile/stats.svg
-          token: ${{ secrets.GITHUB_TOKEN }}
+          token: ${{ secrets.PAT }}
 
       - name: Generate top languages card
         uses: readme-tools/github-readme-stats-action@v1
