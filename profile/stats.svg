@@ -8,12 +8,12 @@
         role="img"
         aria-labelledby="descId"
       >
-        <title id="titleId">Estat&#237;sticas do GitHub de Diego Silva Prado, Rank: B-</title>
-        <desc id="descId">Total de estrelas: 1, Total de Commits  (Ano passado) : 11441, Total de PRs: 10, Total de Issues: 0, Contribuiu para (ano passado): 4</desc>
+        <title id="titleId">Estat&#237;sticas do GitHub, Rank: B-</title>
+        <desc id="descId">Total de estrelas: 1, Total de Commits  (Ano passado) : 11468, Total de PRs: 10, Total de Issues: 0, Contribuiu para (ano passado): 4</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
-            fill: #A855F7;
+            fill: #FFFFFF;
             animation: fadeInAnimation 0.8s ease-in-out forwards;
           }
           @supports(-moz-appearance: auto) {
@@ -22,7 +22,7 @@
           }
           
     .stat {
-      font: 600 14px 'Segoe UI', Ubuntu, "Helvetica Neue", Sans-Serif; fill: #ffffff;
+      font: 600 14px 'Segoe UI', Ubuntu, "Helvetica Neue", Sans-Serif; fill: #C9D1D9;
     }
     @supports(-moz-appearance: auto) {
       /* Selector detects Firefox */
@@ -33,7 +33,7 @@
       animation: fadeInAnimation 0.3s ease-in-out forwards;
     }
     .rank-text {
-      font: 800 24px 'Segoe UI', Ubuntu, Sans-Serif; fill: #ffffff;
+      font: 800 24px 'Segoe UI', Ubuntu, Sans-Serif; fill: #C9D1D9;
       animation: scaleInAnimation 0.3s ease-in-out forwards;
     }
     .rank-percentile-header {
@@ -46,18 +46,18 @@
     .not_bold { font-weight: 400 }
     .bold { font-weight: 700 }
     .icon {
-      fill: #A855F7;
+      fill: #FFFFFF;
       display: block;
     }
 
     .rank-circle-rim {
-      stroke: #A855F7;
+      stroke: #FFFFFF;
       fill: none;
       stroke-width: 6;
       opacity: 0.2;
     }
     .rank-circle {
-      stroke: #A855F7;
+      stroke: #FFFFFF;
       stroke-dasharray: 250;
       fill: none;
       stroke-width: 6;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 169.7241301088205;
+        stroke-dashoffset: 169.72413010882045;
       }
     }
   
@@ -109,10 +109,10 @@
           y="0.5"
           rx="4.5"
           height="99%"
-          stroke="#e4e2e2"
+          stroke="#30363D"
           width="466"
-          fill="#0D1117"
-          stroke-opacity="0"
+          fill="#000000"
+          stroke-opacity="1"
         />
 
         
@@ -126,7 +126,7 @@
         y="0"
         class="header"
         data-testid="header"
-      >Estat&#237;sticas do GitHub de Diego Silva Prado</text>
+      >Estat&#237;sticas do GitHub</text>
     </g>
       </g>
     
@@ -177,7 +177,7 @@
         x="269.01"
         y="12.5"
         data-testid="commits"
-      >11.4k</text>
+      >11.5k</text>
     </g>
   </g><g transform="translate(0, 50)">
     <g class="stagger" style="animation-delay: 750ms" transform="translate(25, 0)">
