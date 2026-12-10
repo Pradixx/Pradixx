@@ -1,23 +1,21 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=7c3aed&height=220&section=header&text=Diego%20Prado&fontSize=58&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Full%20Stack%20Developer%20%E2%80%A2%20Automa%C3%A7%C3%A3o%20%26%20Dados&descSize=20&descAlignY=62&descAlign=50" alt="Diego Prado"/>
+  <img src="./profile/banner.svg" width="100%" alt="Welcome to Diego's GitHub"/>
 </div>
 
 <div align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=A855F7&center=true&vCenter=true&width=600&lines=Java+%7C+Spring+Boot+%7C+JavaFX;TypeScript+%7C+NestJS+%7C+React;Python+%7C+N8N+%7C+Automa%C3%A7%C3%A3o+com+IA;Dados+reais+do+Banco+Central+%F0%9F%93%88" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=1000&color=FFFFFF&center=true&vCenter=true&width=600&lines=Java+%7C+Spring+Boot+%7C+JavaFX;TypeScript+%7C+NestJS+%7C+React;Python+%7C+N8N+%7C+Automa%C3%A7%C3%A3o+com+IA" alt="Typing SVG" />
   </a>
 </div>
 
 <div align="center">
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/diego-prado-dev/)
-[![Gmail](https://img.shields.io/badge/Gmail-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:dieguittosilva09@gmail.com)
-[![DeD TechStack](https://img.shields.io/badge/Org-DeD--TechStack-7c3aed?style=flat-square&logo=github&logoColor=white)](https://github.com/DeD-TechStack)
-![Profile views](https://komarev.com/ghpvc/?username=Pradixx&color=7c3aed&style=flat-square&label=visitas)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-000000?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/diego-prado-dev/)
+[![Gmail](https://img.shields.io/badge/Gmail-000000?style=for-the-badge&logo=gmail&logoColor=white)](mailto:dieguittosilva09@gmail.com)
+[![DeD TechStack](https://img.shields.io/badge/DeD--TechStack-000000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/DeD-TechStack)
+[![ghcommits](https://img.shields.io/badge/ghcommits-000000?style=for-the-badge&logo=git&logoColor=white)](https://ghcommits.com/u/Pradixx)
 
 </div>
-
----
 
 <h2 align="center">👨‍💻 Sobre mim</h2>
 
@@ -31,8 +29,6 @@
 
 <br clear="right"/>
 
----
-
 <h2 align="center">🦆 Na Pato Jack</h2>
 
 > Hoje passo boa parte dos meus dias na **Pato Jack**.
@@ -40,8 +36,6 @@
 > Meu trabalho é olhar para como as coisas acontecem por lá, um pedido que sai, uma mensagem que chega, uma planilha que alguém atualiza toda manhã, e perguntar se dá para deixar isso mais leve. Às vezes a resposta é uma feature bem feita, às vezes um agente de IA, às vezes só um processo bem escrito que todo mundo entende.
 >
 > Os projetos ficam entre a gente, mas o que eu levo deles fica aqui: aprendi que o melhor sistema é aquele que sai do caminho das pessoas. 💜
-
----
 
 <h2 align="center">🚀 Projetos em destaque</h2>
 
@@ -55,57 +49,47 @@
 | [**Api-Frete**](https://github.com/Pradixx/Api-Frete) | Cotação de frete entre transportadoras por volume, peso e seguro | Java · Spring Boot · JPA · MySQL · Docker |
 | [**Disparador do Dígito**](https://github.com/Pradixx/Disparador-Do-Digito) | Extensão Chrome para disparo em massa no WhatsApp Web com variáveis dinâmicas | JavaScript · Manifest V3 · CSV |
 
----
-
 <h2 align="center">🛠️ Tech Stack</h2>
 
 <div align="center">
 
 **Linguagens**<br/>
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![C#](https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Java](https://img.shields.io/badge/Java-000000?style=for-the-badge&logo=openjdk&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-000000?style=for-the-badge&logo=typescript&logoColor=white)
+![Python](https://img.shields.io/badge/Python-000000?style=for-the-badge&logo=python&logoColor=white)
+![C#](https://img.shields.io/badge/C%23-000000?style=for-the-badge&logo=dotnet&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-000000?style=for-the-badge&logo=javascript&logoColor=white)
 
 **Frameworks**<br/>
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
-![Spring Security](https://img.shields.io/badge/Spring_Security-6DB33F?style=for-the-badge&logo=springsecurity&logoColor=white)
-![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge&logo=nestjs&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![JavaFX](https://img.shields.io/badge/JavaFX-007396?style=for-the-badge&logo=openjdk&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-000000?style=for-the-badge&logo=springboot&logoColor=white)
+![Spring Security](https://img.shields.io/badge/Spring_Security-000000?style=for-the-badge&logo=springsecurity&logoColor=white)
+![NestJS](https://img.shields.io/badge/NestJS-000000?style=for-the-badge&logo=nestjs&logoColor=white)
+![React](https://img.shields.io/badge/React-000000?style=for-the-badge&logo=react&logoColor=white)
+![JavaFX](https://img.shields.io/badge/JavaFX-000000?style=for-the-badge&logo=openjdk&logoColor=white)
 
 **Dados, DevOps e Automação**<br/>
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![n8n](https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-000000?style=for-the-badge&logo=mysql&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-000000?style=for-the-badge&logo=postgresql&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-000000?style=for-the-badge&logo=sqlite&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-000000?style=for-the-badge&logo=docker&logoColor=white)
+![n8n](https://img.shields.io/badge/n8n-000000?style=for-the-badge&logo=n8n&logoColor=white)
+![Git](https://img.shields.io/badge/Git-000000?style=for-the-badge&logo=git&logoColor=white)
 
 </div>
 
----
-
-<h2 align="center">📊 Stats</h2>
+<h2 align="center">📊 Estatísticas</h2>
 
 <div align="center">
-  <a href="https://ghcommits.com/u/Pradixx"><img src="https://ghcommits.com/api/badge/Pradixx.svg" alt="GitHub Commits Badge"/></a>
+  <img src="./profile/stats.svg" height="170" alt="GitHub stats"/>
+  <img src="https://streak-stats.demolab.com/?user=Pradixx&background=000000&border=30363D&stroke=30363D&ring=FFFFFF&fire=FFFFFF&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=FFFFFF&sideLabels=C9D1D9&dates=8B949E&locale=pt_BR" height="170" alt="GitHub streak"/>
   <br/><br/>
-  <img src="./profile/stats.svg" height="165" alt="GitHub stats"/>
-  <img src="./profile/top-langs.svg" height="165" alt="Linguagens mais usadas"/>
-  <br/>
-  <img src="https://streak-stats.demolab.com/?user=Pradixx&theme=midnight-purple&hide_border=true&background=0D1117&fire=A855F7&ring=A855F7&currStreakLabel=A855F7&locale=pt_BR" height="165" alt="GitHub streak"/>
+  <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Pradixx&bg_color=000000&color=ffffff&title_color=ffffff&line=ffffff&point=ffffff&area=true&area_color=3a3a3a&border_color=30363d&custom_title=Gr%C3%A1fico%20de%20contribui%C3%A7%C3%B5es" width="100%" alt="Gráfico de contribuições"/>
+  <br/><br/>
+  <img src="./profile/top-langs.svg" height="150" alt="Linguagens mais usadas"/>
+  <br/><br/>
+  <a href="https://ghcommits.com/u/Pradixx"><img src="https://ghcommits.com/api/badge/Pradixx.svg" alt="GitHub Commits Badge"/></a>
 </div>
-
----
-
-<h2 align="center">🐍 Cobrinha</h2>
 
 <div align="center">
   <img src="https://raw.githubusercontent.com/Pradixx/Pradixx/output/snake.svg" alt="Snake animation"/>
-</div>
-
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=7c3aed&height=120&section=footer" alt=""/>
 </div>
