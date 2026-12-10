@@ -80,8 +80,8 @@
 <h2 align="center">📊 Estatísticas</h2>
 
 <div align="center">
-  <img src="./profile/stats.svg" height="170" alt="GitHub stats"/>
-  <img src="https://streak-stats.demolab.com/?user=Pradixx&background=000000&border=30363D&stroke=30363D&ring=FFFFFF&fire=FFFFFF&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=FFFFFF&sideLabels=C9D1D9&dates=8B949E&locale=pt_BR" height="170" alt="GitHub streak"/>
+  <img src="./profile/stats.svg" width="49%" alt="GitHub stats"/>
+  <img src="https://streak-stats.demolab.com/?user=Pradixx&background=000000&border=30363D&stroke=30363D&ring=FFFFFF&fire=FFFFFF&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=FFFFFF&sideLabels=C9D1D9&dates=8B949E&locale=pt_BR" width="49%" alt="GitHub streak"/>
   <br/><br/>
   <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Pradixx&bg_color=000000&color=ffffff&title_color=ffffff&line=ffffff&point=ffffff&area=true&area_color=3a3a3a&border_color=30363d&custom_title=Gr%C3%A1fico%20de%20contribui%C3%A7%C3%B5es" width="100%" alt="Gráfico de contribuições"/>
   <br/><br/>
