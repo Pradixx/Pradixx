@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-label="Welcome to Diego's GitHub">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#d9d9d9"/>
+      <stop offset="0.55" stop-color="#9c9c9c"/>
+      <stop offset="1" stop-color="#5a5a5a"/>
+    </linearGradient>
+    <linearGradient id="hillFar" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#4a4a4a"/>
+      <stop offset="1" stop-color="#2a2a2a"/>
+    </linearGradient>
+    <linearGradient id="hillMid" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#2b2b2b"/>
+      <stop offset="1" stop-color="#121212"/>
+    </linearGradient>
+    <linearGradient id="hillNear" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#151515"/>
+      <stop offset="1" stop-color="#000000"/>
+    </linearGradient>
+    <linearGradient id="river" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0.95"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="320" fill="url(#sky)"/>
+
+  <path d="M0 215 C 180 190, 330 200, 470 212 S 760 190, 900 204 S 1110 196, 1200 206 V320 H0Z" fill="url(#hillFar)"/>
+  <path d="M0 240 C 160 222, 300 236, 450 246 S 700 226, 860 238 S 1100 230, 1200 236 V320 H0Z" fill="url(#hillMid)"/>
+
+  <path d="M612 214 C 596 230, 640 240, 610 254 S 520 276, 560 300 S 700 312, 650 320 L 700 320 C 760 306, 600 294, 640 276 S 680 250, 650 238 S 620 224, 618 214Z" fill="url(#river)"/>
+
+  <path d="M0 272 C 140 258, 260 268, 420 286 S 520 300, 560 320 H0Z" fill="url(#hillNear)"/>
+  <path d="M1200 268 C 1060 256, 920 266, 800 284 S 720 304, 700 320 H1200Z" fill="url(#hillNear)"/>
+
+  <text x="600" y="98" text-anchor="middle" font-family="'Courier New', Consolas, monospace" font-size="40" fill="#111111" letter-spacing="2">Welcome to Diego's GitHub</text>
+  <text x="600" y="146" text-anchor="middle" font-family="'Courier New', Consolas, monospace" font-size="30" fill="#111111">&lt;/&gt;</text>
+</svg>
